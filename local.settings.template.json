@@ -1,0 +1,19 @@
+{
+  "readme": {
+    "notice": "COPY THIS FILE TO local.settings.json and then update the fields in that file"
+  },
+  "phemex": {
+    "apiId": "-- from the API management section of your Phemex account or subaccount",
+    "apiSecret": "-- from the API management section of your Phemex account or subaccount"
+  },
+  "todoist": {
+    "apiToken": "API Token from your Todoist.com account",
+    "project": "TradingView",
+    "inbox": "Incoming Alerts",
+    "outbox": "Processed Alerts"
+  },
+  "rules": {
+    "buyOnGoldStarAlert": true,
+    "buyOnTestAlert": false
+  }
+}
